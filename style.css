@@ -1,0 +1,14 @@
+/* Crib Crawl web pages (BRAND.md): ivory card stock, walnut ink, brass and felt accents. */
+:root { --walnut: #3B2417; --ink: #2A1B12; --ivory: #F7F0DB; --brass: #B8862E; --felt: #1A4D36; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--walnut); color: var(--ink); font: 17px/1.6 -apple-system, "Helvetica Neue", Arial, sans-serif; }
+main { max-width: 700px; margin: 32px auto; padding: 32px 28px; background: var(--ivory); border-radius: 18px; border: 2px solid var(--brass); }
+header { display: flex; align-items: center; gap: 18px; margin-bottom: 8px; }
+header img { width: 84px; height: 84px; border-radius: 19px; }
+h1, h2 { font-family: "New York", Georgia, "Times New Roman", serif; }
+h1 { font-size: 2rem; margin: 0; }
+h2 { font-size: 1.25rem; margin-top: 1.8rem; color: var(--felt); }
+.tag { margin: 2px 0 0; color: #7A4A2B; }
+a { color: #8E2A1E; }
+nav { margin-top: 24px; font-size: .95rem; }
+footer { text-align: center; color: #D9C39A; font-size: .85rem; margin: 0 0 32px; }
